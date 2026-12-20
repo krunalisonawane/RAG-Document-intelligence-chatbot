@@ -1,0 +1,10 @@
+{
+  "description": "Helps organizations search company documents with an AI assistant, cited answers, evidence checks, and tools to manage knowledge, uploads, and usage.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
